@@ -390,6 +390,10 @@ of the countdown is available as CSS-Class selector:**
 }
 ```
 
+For a bright display, please follow these instructions:
+
+[flipclock-light](documentation\flipclock-light.md)
+
 #### Widget Countdown NixieClock
 
 ![Widget Countdown NixieClock](admin/mytime-nixie-countdown.png)
@@ -510,6 +514,10 @@ The time components are always displayed after the selected date components
 in the order hours, minutes, seconds.
 The display size can be controlled via the CSS `font-size` setting.
 
+For a bright display, please follow these instructions:
+
+[flipclock-light](documentation\flipclock-light.md)
+
 #### Widget Clock NixieClock
 
 ![Widget Clock NixieClock](admin/mytime-nixie-clock.png)
@@ -596,6 +604,7 @@ of the countdown is available as CSS-Class selector:**
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+
 ### 3.0.5 (2026-09-01)
 
 - prepare for stable release
