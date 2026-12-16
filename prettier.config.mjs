@@ -6,12 +6,12 @@ export default {
     // uncomment next line if you prefer double quotes
     // singleQuote: false,
     overrides: [
-        ...(prettierConfig.overrides || []),
+        ...(prettierConfig.overrides ?? []),
         {
-            files: 'admin/jsonConfig.json5',
+            files: ['*.json', '*.json5', '*.jsonc'],
             options: {
-                parser: 'jsonc',
+                tabWidth: 2,
             },
         },
     ],
-}
+};

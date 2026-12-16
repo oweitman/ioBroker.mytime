@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "mytime",
-    "version": "3.0.5",
+    "version": "3.0.6",
     "titleLang": {
       "en": "MyTime",
       "de": "MyTime",
@@ -32,6 +32,19 @@
       "oweitman <oweitman@gmx.de>"
     ],
     "news": {
+      "3.0.6": {
+        "en": "fix position and size of th divider in widget the clock flipclock",
+        "de": "Position und Größe des Teilers im Widget, der Uhr, fixieren",
+        "ru": "фиксируйте положение и размер разделителя в виджете: часы, флип-часы",
+        "pt": "fixe a posição e o tamanho do divisor no widget: o flipclock",
+        "nl": "vaste positie en grootte van de verdeler in de widget, de flipclock van de klok",
+        "fr": "fixer la position et la taille du séparateur dans le widget",
+        "it": "fissa posizione e dimensione del divisore nel widget",
+        "es": "fijar la posición y el tamaño del divisor en el widget del reloj",
+        "pl": "ustal pozycję i rozmiar dzielnika w widżecie flipclock zegara",
+        "uk": "фіксуйте положення та розмір розділювача у віджеті годинника flipclock",
+        "zh-cn": "修复小部件中分隔线的位置和大小时钟 flipclock"
+      },
       "3.0.5": {
         "en": "prepare for stable release",
         "de": "Bereiten Sie sich auf die stabile Version vor.",

@@ -31,10 +31,9 @@ const clockFlip = {
         var color = data.clock_color || '';
         var background = data.clock_background_color || '';
         var dots = data.clock_dot_color || '';
-        var content = `<style>#${widgetID} .clock-flip{display:flex;align-items:flex-start;white-space:nowrap}`;
+        var content = `<style>#${widgetID} .clock-flip{display:flex;align-items:flex-start;white-space:nowrap;margin-top:.1375em}`;
         content += `#${widgetID} .clock-flip-unit{flex:0 0 1.75em;width:1.75em}`;
-        content += `#${widgetID} .clock-flip-unit .flip-clock-wrapper{display:flex;width:1.75em;min-width:1.75em;margin:0}`;
-        content += `#${widgetID} .clock-flip-separator{font-size:.6em;line-height:2.083333em;margin:0 .083333em}`;
+        content += `#${widgetID} .clock-flip-unit.flip-clock-wrapper{width:1.75em;min-width:1.75em;margin:0}`;
         if (font) {
             content += `#${widgetID} .flip-clock-wrapper{font-family:${font}}`;
         }
@@ -42,12 +41,13 @@ const clockFlip = {
             content += `#${widgetID} .flip-clock-wrapper ul li a div div.inn{${color ? `color:${color};` : ''}${background ? `background-color:${background};` : ''}}`;
         }
         if (dots) {
-            content += `#${widgetID} .flip-clock-dot{background-color:${dots}}#${widgetID} .clock-flip-separator{color:${dots}}`;
+            content += `#${widgetID} .flip-clock-dot{background-color:${dots}}`;
         }
         content += `#${widgetID} .clock-flip-unit{display:inline-block}</style><div class="clock-flip">`;
         enabled.forEach(([key], index) => {
             if (index) {
-                content += '<span class="clock-flip-separator">:</span>';
+                content +=
+                    '<span class="flip-clock-divider"><span class="flip-clock-dot top"></span><span class="flip-clock-dot bottom"></span></span>';
             }
             content += `<span class="clock-flip-unit clock-${key}"></span>`;
         });
